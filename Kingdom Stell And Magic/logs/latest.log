@@ -1,0 +1,165 @@
+[11:51:59] [main/INFO]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[11:51:59] [main/INFO]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[11:51:59] [main/INFO]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLTweaker
+[11:51:59] [main/INFO]: Forge Mod Loader version 14.23.5.2859 for Minecraft 1.12.2 loading
+[11:51:59] [main/INFO]: Java is Java HotSpot(TM) 64-Bit Server VM, version 1.8.0_51, running on Windows 10:amd64:10.0, installed at C:\Users\enver\AppData\Roaming\.minecraft\runtime\jre-legacy\wýndows\jre-legacy
+[11:51:59] [main/INFO]: Searching C:\Users\enver\AppData\Roaming\.minecraft\versions\Kingdom Stell And Magic\mods for mods
+[11:51:59] [main/INFO]: Loading tweaker optifine.OptiFineForgeTweaker from OptiFine-1.12.2_HD_U_G5.jar
+[11:51:59] [main/INFO]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[11:51:59] [main/INFO]: Loading tweak class name optifine.OptiFineForgeTweaker
+[11:51:59] [main/INFO]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[11:51:59] [main/INFO]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[11:51:59] [main/INFO]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[11:51:59] [main/INFO]: Calling tweak class optifine.OptiFineForgeTweaker
+[11:51:59] [main/INFO]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: acceptOptions
+[11:51:59] [main/INFO]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: injectIntoClassLoader
+[11:51:59] [main/INFO]: [optifine.OptiFineClassTransformer:dbg:242]: OptiFine ClassTransformer
+[11:51:59] [main/INFO]: [optifine.OptiFineClassTransformer:dbg:242]: OptiFine ZIP file: C:\Users\enver\AppData\Roaming\.minecraft\versions\Kingdom Stell And Magic\mods\OptiFine-1.12.2_HD_U_G5.jar
+[11:51:59] [main/INFO]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[11:52:01] [main/INFO]: Found valid fingerprint for Minecraft Forge. Certificate fingerprint e3c3d50c7c986df74c645c0ac54639741c90a557
+[11:52:01] [main/INFO]: Found valid fingerprint for Minecraft. Certificate fingerprint cd99959656f753dc28d863b46769f7f8fbaefcfc
+[11:52:01] [main/INFO]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[11:52:01] [main/INFO]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[11:52:01] [main/INFO]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[11:52:01] [main/INFO]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[11:52:01] [main/INFO]: [optifine.OptiFineForgeTweaker:dbg:56]: OptiFineForgeTweaker: getLaunchArguments
+[11:52:01] [main/INFO]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[11:52:03] [Client thread/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', name='PROD'
+[11:52:03] [Client thread/INFO]: Setting user: CompileMaster
+[11:52:06] [Client thread/INFO]: [OptiFine] *** Reflector Forge ***
+[11:52:06] [Client thread/INFO]: [OptiFine] *** Reflector Vanilla ***
+[11:52:06] [Client thread/INFO]: LWJGL Version: 2.9.4
+[11:52:07] [Client thread/INFO]: [OptiFine] 
+[11:52:07] [Client thread/INFO]: [OptiFine] OptiFine_1.12.2_HD_U_G5
+[11:52:07] [Client thread/INFO]: [OptiFine] Build: 20210124-142939
+[11:52:07] [Client thread/INFO]: [OptiFine] OS: Windows 10 (amd64) version 10.0
+[11:52:07] [Client thread/INFO]: [OptiFine] Java: 1.8.0_51, Oracle Corporation
+[11:52:07] [Client thread/INFO]: [OptiFine] VM: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+[11:52:07] [Client thread/INFO]: [OptiFine] LWJGL: 2.9.4
+[11:52:07] [Client thread/INFO]: [OptiFine] OpenGL: AMD Radeon(TM) Graphics, version 4.6.0 Compatibility Profile Context 24.7.1.240618, ATI Technologies Inc.
+[11:52:07] [Client thread/INFO]: [OptiFine] OpenGL Version: 4.6.0
+[11:52:07] [Client thread/INFO]: [OptiFine] OpenGL Fancy fog: Not available (GL_NV_fog_distance)
+[11:52:07] [Client thread/INFO]: [OptiFine] Maximum texture size: 16384x16384
+[11:52:07] [VersionCheck/INFO]: [OptiFine] Checking for new version
+[11:52:07] [Client thread/INFO]: [Shaders] OpenGL Version: 4.6.0 Compatibility Profile Context 24.7.1.240618
+[11:52:07] [Client thread/INFO]: [Shaders] Vendor:  ATI Technologies Inc.
+[11:52:07] [Client thread/INFO]: [Shaders] Renderer: AMD Radeon(TM) Graphics
+[11:52:07] [Client thread/INFO]: [Shaders] Capabilities:  2.0  2.1  3.0  3.2  4.0 
+[11:52:07] [Client thread/INFO]: [Shaders] GL_MAX_DRAW_BUFFERS: 8
+[11:52:07] [Client thread/INFO]: [Shaders] GL_MAX_COLOR_ATTACHMENTS_EXT: 8
+[11:52:07] [Client thread/INFO]: [Shaders] GL_MAX_TEXTURE_IMAGE_UNITS: 32
+[11:52:07] [Client thread/INFO]: [Shaders] Load shaders configuration.
+[11:52:07] [Client thread/INFO]: [Shaders] Save shaders configuration.
+[11:52:07] [Client thread/INFO]: [Shaders] No shaderpack loaded.
+[11:52:07] [Client thread/INFO]: [OptiFine] [Shaders] Delayed loading of block mappings after resources are loaded
+[11:52:07] [Client thread/INFO]: [OptiFine] [Shaders] Delayed loading of item mappings after resources are loaded
+[11:52:07] [Client thread/INFO]: [OptiFine] [Shaders] Delayed loading of entity mappings after resources are loaded
+[11:52:08] [Client thread/INFO]: Forge Mod Loader has detected optifine OptiFine_1.12.2_HD_U_G5, enabling compatibility features
+[11:52:08] [Client thread/INFO]: Could not load splash.properties, will create a default one
+[11:52:08] [Client thread/INFO]: -- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 1.8.0_51, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+	Memory: 822639448 bytes (784 MB) / 1073741824 bytes (1024 MB) up to 16441671680 bytes (15680 MB)
+	JVM Flags: 7 total; -Xmx15657M -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	Loaded coremods (and transformers): 
+	GL info: ' Vendor: 'ATI Technologies Inc.' Version: '4.6.0 Compatibility Profile Context 24.7.1.240618' Renderer: 'AMD Radeon(TM) Graphics'
+[11:52:08] [Client thread/INFO]: MinecraftForge v14.23.5.2859 Initialized
+[11:52:08] [Client thread/INFO]: Starts to replace vanilla recipe ingredients with ore ingredients.
+[11:52:08] [Client thread/INFO]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
+[11:52:08] [Client thread/INFO]: Replaced 1227 ore ingredients
+[11:52:08] [Client thread/INFO]: Searching C:\Users\enver\AppData\Roaming\.minecraft\versions\Kingdom Stell And Magic\mods for mods
+[11:52:09] [Client thread/INFO]: Forge Mod Loader has identified 4 mods to load
+[11:52:09] [Client thread/INFO]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at CLIENT
+[11:52:09] [Client thread/INFO]: Attempting connection with missing mods [minecraft, mcp, FML, forge] at SERVER
+[11:52:09] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge
+[11:52:10] [Client thread/INFO]: Processing ObjectHolder annotations
+[11:52:10] [Client thread/INFO]: Found 1168 ObjectHolder annotations
+[11:52:10] [Client thread/INFO]: Identifying ItemStackHolder annotations
+[11:52:10] [Client thread/INFO]: Found 0 ItemStackHolder annotations
+[11:52:10] [Client thread/INFO]: Configured a dormant chunk cache size of 0
+[11:52:10] [Forge Version Check/INFO]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.json
+[11:52:10] [Client thread/INFO]: Applying holder lookups
+[11:52:10] [Client thread/INFO]: Holder lookups applied
+[11:52:10] [Client thread/INFO]: Applying holder lookups
+[11:52:10] [Client thread/INFO]: Holder lookups applied
+[11:52:10] [Client thread/INFO]: Applying holder lookups
+[11:52:10] [Client thread/INFO]: Holder lookups applied
+[11:52:10] [Client thread/INFO]: Applying holder lookups
+[11:52:10] [Client thread/INFO]: Holder lookups applied
+[11:52:10] [Client thread/INFO]: Injecting itemstacks
+[11:52:10] [Client thread/INFO]: Itemstack injection complete
+[11:52:10] [Client thread/INFO]: [OptiFine] *** Reloading textures ***
+[11:52:10] [Client thread/INFO]: [OptiFine] Resource packs: Default
+[11:52:11] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[11:52:11] [VersionCheck/INFO]: [OptiFine] Version found: G5
+[11:52:11] [Thread-5/INFO]: Initializing LWJGL OpenAL
+[11:52:11] [Thread-5/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[11:52:11] [Thread-5/INFO]: OpenAL initialized.
+[11:52:12] [Sound Library Loader/INFO]: Sound engine started
+[11:52:12] [Thread-3/INFO]: Using alternative sync timing : 200 frames of Display.update took 3471449500 nanos
+[11:52:13] [Client thread/INFO]: [OptiFine] Mipmap levels: 4
+[11:52:13] [Client thread/INFO]: [OptiFine] Multitexture: false
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_pane_white.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/0_glass_white/glass_white.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_pane_purple.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/10_glass_purple/glass_purple.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_blue.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/11_glass_blue/glass_pane_blue.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_brown.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/12_glass_brown/glass_pane_brown.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_green.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/13_glass_green/glass_pane_green.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_pane_red.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/14_glass_red/glass_red.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_black.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/15_glass_black/glass_pane_black.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_orange.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/1_glass_orange/glass_pane_orange.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_magenta.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/2_glass_magenta/glass_pane_magenta.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_light_blue.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/3_glass_light_blue/glass_pane_light_blue.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_pane_yellow.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/4_glass_yellow/glass_yellow.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_lime.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/5_glass_lime/glass_pane_lime.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pane_pink.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/6_glass_pink/glass_pink.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_gray.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/7_glass_gray/glass_pane_gray.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_pane_silver.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/8_glass_silver/glass_silver.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_cyan.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/9_glass_cyan/glass_pane_cyan.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/bookshelf.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glass.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/glasspane.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] ConnectedTextures: mcpatcher/ctm/default/sandstone.properties
+[11:52:13] [Client thread/INFO]: [OptiFine] Multipass connected textures: false
+[11:52:13] [Client thread/INFO]: [OptiFine] BetterGrass: Parsing default configuration optifine/bettergrass.properties
+[11:52:14] [Client thread/INFO]: [OptiFine] Custom loader sprites: 3
+[11:52:14] [Client thread/INFO]: [OptiFine] Sprite dependencies: 5
+[11:52:14] [Client thread/INFO]: Created: 1024x512 textures-atlas
+[11:52:14] [Client thread/INFO]: [OptiFine] Animated sprites: 22
+[11:52:15] [Client thread/INFO]: Applying holder lookups
+[11:52:15] [Client thread/INFO]: Holder lookups applied
+[11:52:15] [Client thread/INFO]: The game window is being closed by the player, exiting.
+[11:52:15] [Client thread/WARN]: Java has been asked to exit (code 0)
+[11:52:15] [Client thread/WARN]: Exit trace:
+[11:52:15] [Client thread/WARN]: 	net.minecraftforge.fml.common.LoadController.transition(LoadController.java:145)
+[11:52:15] [Client thread/WARN]: 	net.minecraftforge.fml.common.Loader.initializeMods(Loader.java:751)
+[11:52:15] [Client thread/WARN]: 	net.minecraftforge.fml.client.FMLClientHandler.finishMinecraftLoading(FMLClientHandler.java:336)
+[11:52:15] [Client thread/WARN]: 	net.minecraft.client.Minecraft.func_71384_a(Minecraft.java:535)
+[11:52:15] [Client thread/WARN]: 	net.minecraft.client.Minecraft.func_99999_d(Minecraft.java:378)
+[11:52:15] [Client thread/WARN]: 	net.minecraft.client.main.Main.main(SourceFile:123)
+[11:52:15] [Client thread/WARN]: 	sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[11:52:15] [Client thread/WARN]: 	sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+[11:52:15] [Client thread/WARN]: 	sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[11:52:15] [Client thread/WARN]: 	java.lang.reflect.Method.invoke(Method.java:497)
+[11:52:15] [Client thread/WARN]: 	net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+[11:52:15] [Client thread/WARN]: 	net.minecraft.launchwrapper.Launch.main(Launch.java:28)
